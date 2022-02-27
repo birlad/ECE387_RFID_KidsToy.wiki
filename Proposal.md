@@ -10,5 +10,4 @@ The Arduino Uno R3 (ATmega328P microcontroller) will be utilized to build this g
 Other basic components (LEDs, Piezo, etc.) may be added as needed.
 
 # Further Applications
-To make the game more educational, further game modes can be added to be combined with the basic memory game. One such example is to decorate the cards in such a way that no two cards look similar. Two cards will then be "paired" with each other to help teach kids about certain topics, such as: states and their capitals, antonyms of words, etc. The idea is that kids will tap one of the cards and then they have to guess, for example, the "state" or "capital" associated with the card that was just tapped. Other such game modes will be added.
-
+To make the game more educational, further game modes can be added to be combined with the basic memory game. One such example is to decorate the cards in such a way that no two cards look similar. Two cards will then be "paired" with each other to help teach kids about certain topics, such as: states and their capitals, antonyms of words, etc. The idea is that kids will tap one of the cards and then they have to guess, for example, the "state" or "capital" associated with the card that was just tapped. The values on the cards will not change with each game play. Other such game modes may be added. 
