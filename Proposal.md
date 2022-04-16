@@ -6,6 +6,7 @@ The Arduino Uno R3 (ATmega328P microcontroller) will be utilized to build this g
 * MFRC522 RFID Scanner
 * MIFARE Classic 1K Cards
 * HD44780 I2C LCD Display
+* AC/DC Power Adapter
 
 Other components may be added as needed.
 
