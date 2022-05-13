@@ -1,0 +1,3 @@
+I started out with the MFRC522 RFID Library for Arduino, available at [https://github.com/miguelbalboa/rfid](https://github.com/miguelbalboa/rfid). Specifically, I looked at the [DumpInfo](https://github.com/miguelbalboa/rfid/tree/master/examples/DumpInfo) and [ReadAndWrite](https://github.com/miguelbalboa/rfid/tree/master/examples/ReadAndWrite) to learn how the MFRC522 chip writes to/reads from cards.
+
+Next, I did my research to find [MIFARE Classic cards](https://www.amazon.com/YARONGTECH-13-56MHZ-14443A-Printable-Classic-Plastic/dp/B01FR66KWI?th=1) compliant with my chosen MFRC522 module. From here, I traced the ReadAndWrite module to see how data is read from/written to the cards 
