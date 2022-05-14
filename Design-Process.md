@@ -14,3 +14,5 @@ Additionally, reading data from the cards was hard because I had to detect card 
 
 I also was not able to add the second game mode as described in my proposal, which was to make an educational game for kids to match states to their capitals, due to time constraints. This is one other item that can be added to improve the game further.
 
+# Power Reduction Techniques
+The MFRC522 library has built-in techniques to reduce power consumption - mainly, the void loop() method in the Arduino IDE exits if the MFRC522 RFID Reader does not detect any card being held to it. I had to modify this so that my game would keep running even when no card was held to it. I did utilize a technique to make sure that the RFID Reader only wrote to cards when it detected one. However, the reading part of my code runs continuously, even when a card isn't actively held to the reader. Changing this would help reduce power consumption even more and make the game run better as well.
