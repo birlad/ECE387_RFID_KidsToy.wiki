@@ -40,3 +40,8 @@ I also was not able to add the second game mode as described in my proposal, whi
 
 ## Power Reduction Techniques
 The MFRC522 library has built-in techniques to reduce power consumption - mainly, the void loop() method in the Arduino IDE exits if the MFRC522 RFID Reader does not detect any card being held to it. I had to modify this so that my game would keep running even when no card was held to it. I did utilize a technique to make sure that the RFID Reader only wrote to cards when it detected one. However, the reading part of my code runs continuously, even when a card isn't actively held to the reader. Changing this would help reduce power consumption even more and make the game run better as well.
+
+# Resources
+* Arduino RFID Library for MFRC522 - [https://github.com/miguelbalboa/rfid](https://github.com/miguelbalboa/rfid)
+* Reading multiple cards using the UID of available cards - [https://www.instructables.com/RFID-RC522-Data-Reader-Multiple-Cards-With-Arduino/](https://www.instructables.com/RFID-RC522-Data-Reader-Multiple-Cards-With-Arduino/)
+* Converting array of bytes to array of chars - [https://forum.arduino.cc/t/is-it-possible-to-convert-a-byte-to-char/373366/12](https://forum.arduino.cc/t/is-it-possible-to-convert-a-byte-to-char/373366/12)
